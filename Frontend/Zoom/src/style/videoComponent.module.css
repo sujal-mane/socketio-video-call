@@ -1,0 +1,39 @@
+.meetVideoContainer {
+    position: relative;
+    height :100vh;
+    background: rgb(31, 57, 142);
+    
+}
+
+   .meetUserVideo{
+position: absolute;
+bottom: 10vh;
+height: 20vh;
+width :auto;
+right: 0;
+border-radius: 10px;
+}
+.conference{
+    display: flex;
+    padding: 10px;
+   
+   gap: 10px;
+    
+}
+.conference  video{
+    
+    width: 10vw;
+    height: 40vh;
+    min-width : 30vw;
+     border-radius: 10px;
+    
+}
+.buttonContainer  {
+    position: absolute;
+    bottom : 0;
+    text-align: center;
+    width : 100vw;
+    }
+ .buttonContainer svg{
+    font-size: 3rem;
+ }
